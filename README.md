@@ -13,3 +13,10 @@
 I'm a high school student and software developer based in Budapest, Hungary. After discovering the world of programming back in 2021, I have been learning and improving my skills. In the future, I want to work in the aerospace industry.
 
 ---
+
+<h3 align="center">Languages and Tools</h3>
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,js,py,rust,git,bootstrap,nextjs,react,tailwind,arch" />
+</div>
+
+---
