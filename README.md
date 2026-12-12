@@ -37,3 +37,8 @@ Summer of 2026, I found Hack Club, specifically their event Stardance. Looking a
 
 Going into 2027, I want to make even more open-source projects, while also getting into hardware (embedded Rust?). I genuinely enjoy designing and building things, and I will continue to do so in the coming years. 
 </details>
+
+---
+
+<p align="center">"It's the possibility of having a dream come true that makes life interesting."</p>
+<p align="center">- <i><b>Paulo Coelho</b></i></p>
